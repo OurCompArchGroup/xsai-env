@@ -13,6 +13,22 @@ Related helper code also lives under:
 - Analysis or inspection tools
 - Packaging, reporting, or repository-maintenance helpers
 
+## XSAI performance simulator
+
+`tools/xsai-perf-sim` is a private, optional submodule. With repository
+access, run these commands from the `xsai-env` root:
+
+```bash
+git submodule update --init --checkout -- tools/xsai-perf-sim
+make -C tools/xsai-perf-sim -j2 check-host
+export XSAI_PERF_SIM="$PWD/tools/xsai-perf-sim/build/xsai-perf-sim"
+"$XSAI_PERF_SIM" --rtl-config DefaultMatrix2TopsConfig --dump-config
+```
+
+Repeat the `--checkout` command after a change to the pinned commit. Ordinary
+submodule updates skip this module. The simulator runs bare-metal binaries
+without QEMU; see its README for supported RTL presets and modeling limits.
+
 ## Rules
 
 - Prefer small, deterministic tools with clear ownership.

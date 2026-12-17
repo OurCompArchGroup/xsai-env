@@ -64,6 +64,11 @@
 	path = tools/RedLeaves
 	url = https://github.com/OurCompArchGroup/RedLeaves.git
 	branch = main
+[submodule "tools/xsai-perf-sim"]
+	path = tools/xsai-perf-sim
+	url = https://github.com/OurCompArchGroup/xsai-perf-sim.git
+	branch = main
+	update = none
 [submodule "software-MNN"]
 	path = software/MNN
 	url = https://github.com/OurCompArchGroup/MNN.git

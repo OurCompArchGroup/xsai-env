@@ -33,6 +33,10 @@ make init-force
 
 `make init-force` initializes the main submodules, runs the nested XSAI and firmware setup steps, and may take a while on a fresh checkout.
 
+The private [XSAI performance simulator](tools/README.md#xsai-performance-simulator)
+is optional and skipped by default. Follow the linked instructions to fetch
+the pinned version separately if you have access.
+
 ### 2. Load the environment
 
 Use one of these entrypoints before building:
