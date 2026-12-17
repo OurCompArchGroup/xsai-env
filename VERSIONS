@@ -6,7 +6,7 @@
 # Format:
 #   <submodule-path>  <commit>  <date>  <branch/tag>  <remote-url>
 
-# Generated: 2026-10-15 16:08 UTC
+# Generated: 2026-12-17 14:58 UTC
 
 # COMPONENT                     COMMIT                                      DATE                       BRANCH/TAG                      URL
 # ---------                     ------                                      ----                       ----------                      ---
@@ -28,3 +28,4 @@ software/MNN                    f7bee4d8e2e217410afd34a785ee3bde68987d02    2026
 software/llama.cpp              4aefac05bbd425e91887dabc92e0478b9a93888b    2026-08-18 15:10:54 +0800  (detached)                      git@github.com:OurCompArchGroup/llama.cpp.git
 software/ncnn                   915087840ac77fa9bd14d081c573dd0bf2a63f3f    2026-10-13 19:23:53 +0800  (detached)                      git@github.com:OurCompArchGroup/ncnn.git
 tools/RedLeaves                 07fab5395a6cd298e728ca0c900403e70afced5b    2026-10-17 16:01:00 +0800  main                          git@github.com:OurCompArchGroup/RedLeaves.git
+tools/xsai-perf-sim             a67e88988f97b6c8abcab1633639d3c21a833a57    2026-12-17 22:27:46 +0800  (detached)                      git@github.com:OurCompArchGroup/xsai-perf-sim.git
